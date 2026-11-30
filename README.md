@@ -52,7 +52,7 @@ CT-011, CT-012, CT-013, CT-014, CT-015, CT-016, CT-017, CT-018, CT-019, CT-020, 
 
 ## Storage & Continuity Plan
 
-**Canonical data store:** Personal PSU OneDrive Storage Provided by the University
+**Canonical data store:** Personal PSU OneDrive Storage Provided by the University. **NOTE:** This database will need to be moved once student has graduated. 
 
 **Owner and durable access:** Owner: Myself (PhD Student), Has Access: Advisor
 
