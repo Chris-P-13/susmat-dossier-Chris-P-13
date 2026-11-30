@@ -50,6 +50,22 @@ scan_id
 CT-001, CT-002, CT-003, CT-004, CT-005, CT-006, CT-007, CT-008, CT-009, CT-010, 
 CT-011, CT-012, CT-013, CT-014, CT-015, CT-016, CT-017, CT-018, CT-019, CT-020, CT-021, CT-022, CT-023, CT-024, CT-025, CT-026, CT-027, CT-028, CT-029, CT-030, CT-031
 
+## Storage & Continuity Plan
+
+**Canonical data store:** [Personal PSU OneDrive Storage Provided by the University]
+
+**Owner and durable access:** [Owner: Myself (PhD Student), Has Access: Advisor]
+
+**Backup copies:** [Data Backed Up: Raw data, generated and captured images, code, processed data (i.e. excel files); Type of Back Up: Physical Hard Drive, Back Frequency: Weekly]
+
+**Different medium:** [All copies]
+
+**Off-site copy:** [Primary Copy: OneDrive Storage]
+
+**Who verifies:** [Myself (Student)]
+
+**Restore test:** [Restore Tests: Scheduled to be each week after the back up]
+
 *Crosswalk built in Lesson 4.
 
 *This dossier was created as part of the [Sus-Mat NRT](https://susmat-nrt.web.app/) training program.*
