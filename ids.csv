@@ -1,41 +1,41 @@
-Relation,Source_ID,Target_ID,Status,Evidence, Notes
-ct_scan_to_sid,CT-001,B3-5,Matched, raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-002,B3-1,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-003,B3-3,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-004,B3-2,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-005,B3-4,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-006,B6-4,Matched,raw/CT-scan-sheet.csv
+Relation,Source_ID,Target_ID,Status,Evidence,Notes
+ct_scan_to_sid,CT-001,B3-5,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-002,B3-1,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-003,B3-3,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-004,B3-2,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-005,B3-4,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-006,B6-4,Matched,raw/CT-scan-sheet.csv,
 ct_scan_to_sid,CT-007,-,Unrecoverable,raw/CT-scan-sheet.csv,Label Smugged
-ct_scan_to_sid,CT-008,B1-4,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-009,B5-1,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-010,B1-1,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-011,B2-5,Matched,raw/CT-scan-sheet.csv
+ct_scan_to_sid,CT-008,B1-4,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-009,B5-1,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-010,B1-1,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-011,B2-5,Matched,raw/CT-scan-sheet.csv,
 ct_scan_to_sid,CT-012,B4-2,Ambiguous,raw/CT-scan-sheet.csv,Unknown which is the rescan vs original
-ct_scan_to_sid,CT-013,B5-5,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-014,B1-3,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-015,B1-5,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-016,B2-4,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-017,B1-2,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-018,B5-2,Matched,raw/CT-scan-sheet.csv
+ct_scan_to_sid,CT-013,B5-5,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-014,B1-3,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-015,B1-5,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-016,B2-4,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-017,B1-2,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-018,B5-2,Matched,raw/CT-scan-sheet.csv,
 ct_scan_to_sid,CT-019,B4-2,Ambiguous,raw/CT-scan-sheet.csv,Unknown which is the rescan vs original
-ct_scan_to_sid,CT-020,B4-1,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-021,B5-3,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-022,B2-1,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-023,B2-2,Matched,raw/CT-scan-sheet.csv
+ct_scan_to_sid,CT-020,B4-1,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-021,B5-3,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-022,B2-1,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-023,B2-2,Matched,raw/CT-scan-sheet.csv,
 ct_scan_to_sid,CT-024,-,Unrecoverable,raw/CT-scan-sheet.csv,Label Smugged
-ct_scan_to_sid,CT-025,B4-5,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-026,B4-3,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-027,B6-1,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-028,B6-5,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-029,B6-3,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-030,B4-4,Matched,raw/CT-scan-sheet.csv
-ct_scan_to_sid,CT-031,B3-6,Matched,raw/CT-scan-sheet.csv
+ct_scan_to_sid,CT-025,B4-5,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-026,B4-3,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-027,B6-1,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-028,B6-5,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-029,B6-3,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-030,B4-4,Matched,raw/CT-scan-sheet.csv,
+ct_scan_to_sid,CT-031,B3-6,Matched,raw/CT-scan-sheet.csv,
 tensile_batch_to_synthesis_batch,B03,B03-A,Ambiguous,raw/batch-notes.txt,Unknown which is -A or -B
 tensile_batch_to_synthesis_batch,B03,B03-B,Ambiguous,raw/batch-notes.txt,Unknown which is -A or -B
 tensile_batch_to_synthesis_batch,B04,B04-A,Ambiguous,raw/batch-notes.txt,Unknown which is -A or -B
 tensile_batch_to_synthesis_batch,B04,B04-B,Ambiguous,raw/batch-notes.txt,Unknown which is -A or -B
 tensile_batch_to_synthesis_batch,B05,B05-A,Ambiguous,raw/batch-notes.txt,Unknown which is -A or -B
 tensile_batch_to_synthesis_batch,B05,B05-B,Ambiguous,raw/batch-notes.txt,Unknown which is -A or -B
-tensile_batch_to_synthesis_batch,B01,B01,Matched,raw/batch-notes.txt
-tensile_batch_to_synthesis_batch,B02,B02,Matched,raw/batch-notes.txt
-tensile_batch_to_synthesis_batch,B06,B03,Matched,raw/batch-notes.txt
+tensile_batch_to_synthesis_batch,B01,B01,Matched,raw/batch-notes.txt,
+tensile_batch_to_synthesis_batch,B02,B02,Matched,raw/batch-notes.txt,
+tensile_batch_to_synthesis_batch,B06,B03,Matched,raw/batch-notes.txt,
