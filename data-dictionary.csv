@@ -1,1 +1,9 @@
 field, description,	type,	unit,	notes
+SID, The Scan ID, string, unitless, **NOTE:** The Scan ID is not the same as the Batch ID
+T1, Tensile strength of specimen, Float, MPa,
+P, Pressure at specimen synthesis, Double, MPa,
+YM, unknown, Float, unknown, **NOTE:** It is unknown what this column is measuring
+El, Percent Elongation, Float, unitless, 
+HV, Vicker's Hardness, Float, unitless,
+d_mean, Mean Diameter, Float, micrometers, 
+comp_PP, Unknown, Float, unknown, **NOTE:** It is unknown what this column is measuring
