@@ -2,9 +2,13 @@
 
 ## Identifiers
 **Prompt:** What one ID links every record of a sample, and where is the crosswalk?
+
 **Status:** Decided 
+
 **Answer, exact question, or reason:** Cross walk sheets have been created to match batch numbers to test specimen numbers
+
 **Where recorded, or who/what would settle it:** ids.csv, raw/CT-scan-sheet.csv, raw/batch-notes.txt
+
 **Lead (Open only):** N/A
 
 ## Storage
