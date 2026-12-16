@@ -13,10 +13,10 @@
 
 ## Storage
 **Prompt:** Where is the canonical data store, who controls access, and when was a restore last tested?
-**Status:** Decided | Open | Not applicable
-**Answer, exact question, or reason:**
-**Where recorded, or who/what would settle it:**
-**Lead (Open only):**
+**Status:** Decided
+**Answer, exact question, or reason:** Data to be stored in the university share drive. Files will be backed up to secondary storage location comprised of physical external hard drives and stored at the students desk. Data will be backed up from the desk top to both the university share drive and the secondary storage hard drives weekly. 
+**Where recorded, or who/what would settle it:** This Repository's README.md file. 
+**Lead (Open only):** N/A
 
 ## Continuity
 **Prompt:** If you left tomorrow, who could find and open your data, and what would they fail to find?
