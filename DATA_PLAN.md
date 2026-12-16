@@ -21,7 +21,7 @@
 
 **Where recorded, or who/what would settle it:** This Repository's README.md file. 
 
-**Lead (Openonly):** N/A
+**Lead (Open only):** N/A
 
 
 ## Continuity
@@ -33,7 +33,7 @@
 
 **Where recorded, or who/what would settle it:** This Repository's README.md file. (susmat-dossier-Chris-P-13/README.md)
 
-**Lead (Open only):** 
+**Lead (Open only):** A discussion with the advisor is needed in order to determine to whom in the group the responsibility of the managing former student's old collected data.
 
 
 ## Provenance
@@ -74,17 +74,24 @@
 
 ## Sharing
 **Prompt:** What will be shared publicly at publication, under what license, and what must stay restricted?
-**Status:** Decided | Open | Not applicable
-**Answer, exact question, or reason:**
-**Where recorded, or who/what would settle it:**
-**Lead (Open only):**
+
+**Status:** Open
+
+**Answer, exact question, or reason:** Does the sponsor agreement allow public release of the CT stacks at publication?
+
+**Where recorded, or who/what would settle it:** The sponsor agreement and the research office.
+
+**Lead (Open only):** The agreement has a publication-review clause, so derived porosity tables may be allowed even if the raw stacks are not.
+
 
 ## Riskiest open question
 
 ### The question
-
-[Name the Open item, the lesson concept, and the failure mechanism.]
+**Continuity:** Does a new student need to be assigned the ownership of this data? Where in the group share drive can this data be stored. There is a potential loss of Access controls in the event that I leave and data is not transferred to share drive that other students and/or my adviser has access to or if my student account and its stored data is terminated after I leave.
 
 ### Following it further
+Data is already to be stored in physical hard drives in order to ensure redundancy, but in the event of pending loss of the canonical storage data will need to be transferred to a new canonical storage location. 
 
-[Describe two or three possible resolutions, what each needs or costs, and what you would try first. You do not have to pick a winner.]
+**Solution 1 (Preferred):** Move data to another university operated share drive owned by the group rather than an individual student
+
+**Solution 2:** Use an outside cloud/share drive storage pending public access requirements.
