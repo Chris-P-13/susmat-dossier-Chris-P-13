@@ -1,0 +1,60 @@
+# Data Plan
+
+## Identifiers
+**Prompt:** What one ID links every record of a sample, and where is the crosswalk?
+**Status:** Decided 
+**Answer, exact question, or reason:** Cross walk sheets have been created to match batch numbers to test specimen numbers
+**Where recorded, or who/what would settle it:** ids.csv, raw/CT-scan-sheet.csv, raw/batch-notes.txt
+**Lead (Open only):** N/A
+
+## Storage
+**Prompt:** Where is the canonical data store, who controls access, and when was a restore last tested?
+**Status:** Decided | Open | Not applicable
+**Answer, exact question, or reason:**
+**Where recorded, or who/what would settle it:**
+**Lead (Open only):**
+
+## Continuity
+**Prompt:** If you left tomorrow, who could find and open your data, and what would they fail to find?
+**Status:** Decided | Open | Not applicable
+**Answer, exact question, or reason:**
+**Where recorded, or who/what would settle it:**
+**Lead (Open only):**
+
+## Provenance
+**Prompt:** For your most important result, can you trace it back to raw data and methods? Where is the record?
+**Status:** Decided | Open | Not applicable
+**Answer, exact question, or reason:**
+**Where recorded, or who/what would settle it:**
+**Lead (Open only):**
+
+## Meaning
+**Prompt:** Could a stranger interpret every column, unit, and missing value without asking you?
+**Status:** Decided | Open | Not applicable
+**Answer, exact question, or reason:**
+**Where recorded, or who/what would settle it:**
+**Lead (Open only):**
+
+## Quality
+**Prompt:** What validation check runs before data are used, and where are corrections logged?
+**Status:** Decided | Open | Not applicable
+**Answer, exact question, or reason:**
+**Where recorded, or who/what would settle it:**
+**Lead (Open only):**
+
+## Sharing
+**Prompt:** What will be shared publicly at publication, under what license, and what must stay restricted?
+**Status:** Decided | Open | Not applicable
+**Answer, exact question, or reason:**
+**Where recorded, or who/what would settle it:**
+**Lead (Open only):**
+
+## Riskiest open question
+
+### The question
+
+[Name the Open item, the lesson concept, and the failure mechanism.]
+
+### Following it further
+
+[Describe two or three possible resolutions, what each needs or costs, and what you would try first. You do not have to pick a winner.]
