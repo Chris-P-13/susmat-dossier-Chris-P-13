@@ -24,10 +24,14 @@
 
 ## Continuity
 **Prompt:** If you left tomorrow, who could find and open your data, and what would they fail to find?
-**Status:** Decided | Open | Not applicable
-**Answer, exact question, or reason:**
-**Where recorded, or who/what would settle it:**
-**Lead (Open only):**
+
+**Status:** Open
+
+**Answer, exact question, or reason:** Does a new student need to be assigned the ownership of this data? Where in the group share drive can this data be stored. 
+
+**Where recorded, or who/what would settle it:** This Repository's README.md file.
+
+**Lead (Open only):** 
 
 ## Provenance
 **Prompt:** For your most important result, can you trace it back to raw data and methods? Where is the record?
